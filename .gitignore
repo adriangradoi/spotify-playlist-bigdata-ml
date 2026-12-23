@@ -1,0 +1,42 @@
+# Data
+spotify_million_playlist_dataset/
+data/
+output/
+*.parquet
+*.csv
+*.zip
+
+# Models
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+metastore_db/
+spark-warehouse/
+
+# Caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments and secrets
+.venv/
+.venv*/
+venv/
+env/
+.env
+*Key.txt
+credentials.yml
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

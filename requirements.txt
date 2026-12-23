@@ -1,0 +1,7 @@
+pyspark==3.5.1
+graphframes==0.6
+numpy==2.4.3
+pandas==3.0.2
+matplotlib==3.10.9
+pyarrow==23.0.1  # Parquet and Arrow support for pandas
+jupyterlab
